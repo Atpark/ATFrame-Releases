@@ -1,6 +1,6 @@
-# ATFrame 1.0.0 · User guide
+# ATFrame 1.0.1 · User guide
 
-[Download ATFrame 1.0.0 for Mac](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-macOS.zip) · [Spanish manual (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-Manual-ES.pdf) · [English manual (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-Manual-EN.pdf)
+[Download ATFrame 1.0.1 for Mac](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-macOS.zip) · [Spanish manual (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-Manual-ES.pdf) · [English manual (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-Manual-EN.pdf)
 
 ## Connect your console
 
@@ -28,7 +28,7 @@ The app has a local ad hoc signature and lacks Apple Developer ID signing and no
 
 ### Download the right file
 
-Follow the atpark-dev link to GitHub Releases. Download ATFrame-1.0.0-macOS.zip. GitHub’s automatic source archives contain public documentation.
+Follow the atpark-dev link to GitHub Releases. Download ATFrame-1.0.1-macOS.zip. GitHub’s automatic source archives contain public documentation.
 
 ### Verify the download
 
@@ -62,17 +62,17 @@ You can change profiles during play. Use Save as My profile and Restore My profi
 
 Click Video only and use the green window button. Double-click the picture to return. The display stays awake while incoming video is visible.
 
-## Subtitles and sharpness
+## Text and sharpness
 
-If dialogue text looks soft in motion, compare the same scene at 720p, 720p+ and 1080p.
+Intermediate frame resolution affects the sharpness of all in-game text, including menus, dialogue and scoreboards.
 
-### Preserve subtitles
+### Responsiveness or detail
 
-At 720p or 720p+, try this option for bright stationary captions in the lower third of an SDR picture of 1080p or higher. It reuses strokes from the originals. Turn it off if you see stray edges or feel added delay.
+Choose 720p for lower latency. Small lettering may look softer in motion. For sharper text, try 1080p. This can add latency. Original frames retain their capture resolution.
 
-### Choose the resolution
+### When to use 720p+
 
-On supported Macs, 720p+ tries to upscale intermediate frames to 1080p using super resolution. It falls back to 720p when time is short. For finer detail across all intermediate frames, select 1080p and check latency.
+On supported Macs, 720p+ tries to upscale intermediate frames to 1080p using super resolution. It falls back to 720p when time is short. Compare all three modes in the same scene with the latency readout visible.
 
 ### Scaling and brightness
 
@@ -107,12 +107,12 @@ ATFrame processes video on your Mac without network access or telemetry. Files a
 ZIP SHA-256
 
 ```
-00a9c616d8ec1aeeae7dcbcbbf57c28418f41376d4e3f0ed94359f88fbd37735
+2303df42b8b3e07ff8189d918a3dbd665953af307bdd1dcc186221db7e7534bb
 ```
 
 To check the signature, save the ZIP, both manuals and the following three files in a new folder. Open Terminal in that folder and run the commands.
 
-[Public key](https://atpark-dev.pages.dev/atframe/ATFrame-public.pem) · [SHA-256 checksums](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/SHA256SUMS.txt) · [Detached signature](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/SHA256SUMS.txt.sig)
+[Public key](https://atpark-dev.pages.dev/atframe/ATFrame-public.pem) · [SHA-256 checksums](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/SHA256SUMS.txt) · [Detached signature](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/SHA256SUMS.txt.sig)
 
 ```sh
 /usr/bin/openssl dgst -sha256 -verify ATFrame-public.pem -signature SHA256SUMS.txt.sig SHA256SUMS.txt && shasum -a 256 -c SHA256SUMS.txt

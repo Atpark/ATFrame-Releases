@@ -1,6 +1,6 @@
-# ATFrame 1.0.0 · Manual de uso
+# ATFrame 1.0.1 · Manual de uso
 
-[Descargar ATFrame 1.0.0 para Mac](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-macOS.zip) · [Manual en español (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-Manual-ES.pdf) · [Manual en inglés (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/ATFrame-1.0.0-Manual-EN.pdf)
+[Descargar ATFrame 1.0.1 para Mac](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-macOS.zip) · [Manual en español (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-Manual-ES.pdf) · [Manual en inglés (PDF)](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/ATFrame-1.0.1-Manual-EN.pdf)
 
 ## Conecta la consola
 
@@ -28,7 +28,7 @@ La app tiene firma local ad hoc, sin Developer ID ni notarización de Apple. mac
 
 ### Descarga el archivo correcto
 
-Usa el enlace de atpark-dev a GitHub Releases. Descarga ATFrame-1.0.0-macOS.zip. Los archivos automáticos de código fuente contienen documentación pública.
+Usa el enlace de atpark-dev a GitHub Releases. Descarga ATFrame-1.0.1-macOS.zip. Los archivos automáticos de código fuente contienen documentación pública.
 
 ### Verifica la descarga
 
@@ -62,17 +62,17 @@ Puedes cambiar de perfil mientras juegas. Guarda tu combinación en Guardar como
 
 Pulsa Solo vídeo y usa el botón verde de la ventana. Haz doble clic en la imagen para volver. La pantalla se mantiene despierta mientras el vídeo se recibe y está visible.
 
-## Subtítulos y nitidez
+## Texto y nitidez
 
-Si los diálogos pierden definición en movimiento, compara la misma escena a 720p, 720p+ y 1080p.
+La resolución de los fotogramas intermedios afecta a la nitidez de todo el texto del juego, incluidos los menús, los diálogos y los marcadores.
 
-### Conservar subtítulos
+### Respuesta o detalle
 
-En 720p y 720p+, prueba esta opción con subtítulos claros y fijos en el tercio inferior de una imagen SDR de 1080p o más. Reutiliza trazos de los originales. Si ves bordes extraños o notas más retardo, desactívala.
+Elige 720p para priorizar la respuesta. Las letras pequeñas pueden verse más suaves en movimiento. Si prefieres texto más nítido, prueba 1080p. Puede aumentar la latencia. Los originales mantienen la resolución de captura.
 
-### Elige la resolución
+### Cuándo usar 720p+
 
-720p+ intenta ampliar los intermedios a 1080p mediante superresolución en equipos compatibles. Si falta tiempo, usa 720p. Para obtener más definición en todos los intermedios, elige 1080p y comprueba la latencia.
+En equipos compatibles, 720p+ intenta ampliar los intermedios a 1080p mediante superresolución. Si falta tiempo, usa 720p. Compara los tres modos en la misma escena con el contador de latencia visible.
 
 ### Escalado y brillo
 
@@ -107,12 +107,12 @@ ATFrame procesa el vídeo en el Mac, sin red ni telemetría. Solo guarda archivo
 SHA-256 del ZIP
 
 ```
-00a9c616d8ec1aeeae7dcbcbbf57c28418f41376d4e3f0ed94359f88fbd37735
+2303df42b8b3e07ff8189d918a3dbd665953af307bdd1dcc186221db7e7534bb
 ```
 
 Para verificar la firma, guarda el ZIP, ambos manuales y los tres archivos siguientes en una carpeta nueva. Abre Terminal en esa carpeta y ejecuta los comandos.
 
-[Clave pública](https://atpark-dev.pages.dev/atframe/ATFrame-public.pem) · [Sumas SHA-256](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/SHA256SUMS.txt) · [Firma independiente](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.0/SHA256SUMS.txt.sig)
+[Clave pública](https://atpark-dev.pages.dev/atframe/ATFrame-public.pem) · [Sumas SHA-256](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/SHA256SUMS.txt) · [Firma independiente](https://github.com/Atpark/ATFrame-Releases/releases/download/v1.0.1/SHA256SUMS.txt.sig)
 
 ```sh
 /usr/bin/openssl dgst -sha256 -verify ATFrame-public.pem -signature SHA256SUMS.txt.sig SHA256SUMS.txt && shasum -a 256 -c SHA256SUMS.txt
